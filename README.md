@@ -10,11 +10,6 @@
 <pre>
 <br>
 <br>
-<pre>
-<i></i>c+h/int ok!     pref whisper     always iwc     int b4 frq<i>
-<pre>
-<br>
-<br>
 <a href="https://x.com/home">twt</a>
 <br>
 <br>
@@ -29,6 +24,25 @@
 <br>
 <br>
 <img width="50" height="50" alt="favicon" src="https://pixelsafari.neocities.org/favicon/horror/coffin2.gif" />
+<br>
+<br>
+<details>
+  <summary>PONY TOWN</summary>
+
+  * c+h always ok!
+  * int ok unless I'm labeled DNI, slint
+  * pref whisper, rarely will see public messages directed towards me
+  * int b4 frq
+</details>
+<br>
+<br>
+<details>
+  <summary>BOUNDARIES</summary>
+
+  * ***Always iwc***, I am sensitive
+  * Please don't make violent or crude jokes around/about me
+  * I can't promise I'll always be in the right state of mind to be vented to, but anyone is always free to ask to vent to me. Just please respect my decision if I say no
+</details>
 <br>
 <br>
 <i>Profile made mostly for ponytown, I don't post code.</i>
