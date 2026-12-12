@@ -29,10 +29,12 @@
 <details>
   <summary>PONY TOWN</summary>
 
+*User: Toothersgoofers*
+*Friend code: 68756ad94ac2aba346476e47*
   * c+h always ok!
   * int ok unless I'm labeled DNI, slint
   * pref whisper, rarely will see public messages directed towards me
-  * int b4 frq
+  * frq okay! Can't promise I'll accept though, I prefer to interact first
 </details>
 <br>
 <br>
